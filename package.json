@@ -1,0 +1,24 @@
+{
+  "name": "lure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Picks the habits a match shows and words the advice.",
+  "repository": "github:hawk-2/lure",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    ".": "./index.ts",
+    "./*": "./*"
+  },
+  "dependencies": {
+    "roost": "github:hawk-2/roost"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vitest": "^3.2.0"
+  }
+}
